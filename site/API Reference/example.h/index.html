@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>example.h - My Docs</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "example.h";
+        var mkdocs_page_input_path = "API Reference\\example.h.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> My Docs
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">API Reference</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../">Overview</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">My Docs</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">example.h</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="exampleh">example.h</h1>
+<p>Source file: <code>example.h</code></p>
+<style>
+.hm-idx{position:sticky;top:var(--md-header-height,0);z-index:2;
+background:var(--md-default-bg-color,#fff);border-bottom:1px solid rgba(128,128,128,.2);
+padding:8px .8rem;margin:0 -.8rem 16px;text-align:center;
+font-family:ui-monospace,SFMono-Regular,monospace;font-size:13px;letter-spacing:1px}
+.hm-idx a{display:inline-block;min-width:28px;height:28px;line-height:28px;
+text-align:center;text-decoration:none;border-radius:4px;
+color:var(--md-typeset-a-color,#1a73e8);transition:background .15s}
+.hm-idx a:hover{background:rgba(128,128,128,.12)}
+.hm-idx .x{display:inline-block;min-width:28px;height:28px;line-height:28px;
+text-align:center;opacity:.2}
+.hm-example{position:relative;
+background:var(--md-code-bg-color,#f5f5f5);
+border:1px solid rgba(128,128,128,.2);border-radius:6px;
+margin:0 0 16px;overflow:hidden}
+.hm-example-label{display:block;padding:6px 12px;
+font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;
+color:var(--md-default-fg-color--light,#666);
+border-bottom:1px solid rgba(128,128,128,.15);
+background:rgba(128,128,128,.06)}
+.hm-example pre{margin:0!important;border:0!important;border-radius:0!important;
+background:transparent!important}
+.hm-example code{font-size:12.5px!important;line-height:1.5!important}
+.hm-appendix .hm-example{float:none;width:100%;margin:0 0 12px}
+@media(min-width:960px){
+.hm-example{float:right;clear:right;width:45%;margin:0 0 16px 24px}
+}
+@media(max-width:959px){
+.hm-example{width:100%}
+}
+.hm-tc-table{width:100%;border-collapse:collapse;margin:16px 0}
+.hm-tc-table th{background:var(--md-default-fg-color--lightest,#f0f0f0);
+padding:10px 14px;text-align:left;font-size:13px;font-weight:600;
+text-transform:uppercase;letter-spacing:.5px;
+border-bottom:2px solid var(--md-typeset-a-color,#1a73e8)}
+.hm-tc-table td{padding:10px 14px;border-bottom:1px solid rgba(128,128,128,.15);
+vertical-align:top;font-size:13.5px;line-height:1.6}
+.hm-tc-table tr:hover td{background:rgba(128,128,128,.04)}
+.hm-tc-table td:first-child{width:30%;white-space:nowrap}
+.hm-tc-table ol{margin:0;padding-left:1.4em}
+.hm-tc-table ol li{margin:2px 0}
+.hm-tc-table code{font-size:12px;padding:1px 4px;
+background:var(--md-code-bg-color,#f5f5f5);border-radius:3px}
+.hm-tc-table strong{color:var(--md-typeset-a-color,#1a73e8)}
+</style>
+<div class="hm-idx">
+<a href="../#A">A</a>
+<a href="../#B">B</a>
+<span class="x">C</span>
+<span class="x">D</span>
+<a href="../#E">E</a>
+<span class="x">F</span>
+<span class="x">G</span>
+<span class="x">H</span>
+<a href="../#I">I</a>
+<span class="x">J</span>
+<span class="x">K</span>
+<span class="x">L</span>
+<a href="../#M">M</a>
+<span class="x">N</span>
+<span class="x">O</span>
+<a href="../#P">P</a>
+<span class="x">Q</span>
+<span class="x">R</span>
+<a href="../#S">S</a>
+<a href="../#T">T</a>
+<span class="x">U</span>
+<span class="x">V</span>
+<span class="x">W</span>
+<span class="x">X</span>
+<a href="../#Y">Y</a>
+<a href="../#Z">Z</a>
+</div>
+
+<hr />
+<p><a id="func-add"></a></p>
+<h2 id="function-add">Function: <a href="#func-add"><code>add</code></a></h2>
+<pre><code class="language-c">int add(int a, int b)
+</code></pre>
+<p>@brief Calculates the sum of two integers
+@param a First integer
+@param b Second integer
+@return Sum of a and b</p>
+<p><strong>Returns:</strong> <code>int</code></p>
+<hr />
+<p><a id="struct-Point"></a></p>
+<h2 id="struct-point">Struct: <a href="#struct-Point"><code>Point</code></a></h2>
+<pre><code class="language-c">struct Point
+</code></pre>
+<p>@brief Represents a point in 2D space</p>
+<hr />
+<p><a id="sym-y"></a></p>
+<h2 id="y"><a href="#sym-y"><code>y</code></a></h2>
+<pre><code class="language-c">int y
+</code></pre>
+<p>&lt; X coordinate</p>
+<hr />
+<p><a id="sym-}"></a></p>
+<h2 id="_1"><code>}</code></h2>
+<pre><code class="language-c">}
+</code></pre>
+<p>&lt; Y coordinate</p>
+<hr />
+<p><a id="func-print"></a></p>
+<h2 id="function-print">Function: <a href="#func-print"><code>print</code></a></h2>
+<pre><code class="language-c">void print(const char* message)
+</code></pre>
+<p>@brief Prints a message to console
+@param message The text to display</p>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+site_name: My Docs
+nav:
+ - Home: index.md
+
+theme: readthedocs
+
+plugins:
+ - search
+ - cdoc:
+    source_root: src/
